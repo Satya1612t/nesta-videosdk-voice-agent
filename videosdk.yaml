@@ -1,0 +1,10 @@
+agent:
+  id: ag_f1h3gg
+  name: agent-test
+build:
+  image: satyam1612/nesta-voice-agent:v15
+deploy:
+  id: dep_3ifrsx
+  version: v_svi12p
+secrets:
+  env: c91a32e0-62af-42e5-82c1-cf40c1e78ab2

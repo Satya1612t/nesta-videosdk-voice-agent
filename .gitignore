@@ -1,0 +1,11 @@
+.env
+venv/
+audio_cache/
+logs/
+__pycache__/
+*.pyc
+service_account.json
+test*
+
+
+
